@@ -1,0 +1,3 @@
+Welcome to the Kimberling wiki!
+
+Go to list of [[Functions]].
