@@ -30,4 +30,4 @@ KimberlingCenterB[8]
 ```
 
 Other Functions
-[bDistance]
+[[bDistance]] - Gives the distance between two points defined with barycentric coordinates.
