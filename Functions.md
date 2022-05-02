@@ -28,3 +28,6 @@ Returns the barycentric coordinates of point X(n) from the ETC for a triangle wi
 KimberlingCenterB[8]
 {-a + b + c, a - b + c, a + b - c}
 ```
+
+Other Functions
+[bDistance]
