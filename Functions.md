@@ -29,6 +29,6 @@ KimberlingCenterB[8]
 {-a + b + c, a - b + c, a + b - c}
 ```
 
-Other Functions
+**Other Functions**
 
 [[bDistance]] - Gives the distance between two points defined with barycentric coordinates.
