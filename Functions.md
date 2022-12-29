@@ -33,9 +33,9 @@ KimberlingCenterCN[8]
 **Other Functions**
 
 [[bDistance]] - Gives the distance between two points defined with barycentric coordinates.
+
 [[bCollinearityMatrix]] - Checks if three points are collinear. If the result evaluates to zero, they are collinear.
 
-[[
 ```
 bCollinearityMatrix[KimberlingCenterCN[5889], KimberlingCenterCN[6],  KimberlingCenterCN[7503]]
 0
