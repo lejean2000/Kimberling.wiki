@@ -20,13 +20,12 @@ KimberlingCenter[481, PA, PB, PC] // Simplify
 ![result](https://render.githubusercontent.com/render/math?math=%5Cleft%5C{3,%5Cfrac{3%5Cleft(%5Csqrt{2%5Csqrt{2}%2B3}-1%5Cright)}{-%5Csqrt{2}%2B%5Csqrt{2%5Csqrt{2}%2B3}%2B1}%5Cright%5C})
 
 
-**KimberlingCenterCN[n]**
+**X[n]**
 
 Returns the barycentric coordinates of point X(n) from the ETC for a triangle with sides a, b and c.
 
 ```
-
-KimberlingCenterCN[8]
+X[8]
 {-a + b + c, a - b + c, a + b - c}
 ```
 
