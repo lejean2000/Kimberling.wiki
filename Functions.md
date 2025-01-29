@@ -36,6 +36,6 @@ X[8]
 [[bCollinearityMatrix]] - Checks if three points are collinear. If the result evaluates to zero, they are collinear.
 
 ```
-bCollinearityMatrix[KimberlingCenterCN[5889], KimberlingCenterCN[6],  KimberlingCenterCN[7503]]
+bCollinearityMatrix[X[5889], X[6],  X[7503]]
 0
 ```
